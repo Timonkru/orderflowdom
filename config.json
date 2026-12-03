@@ -1,0 +1,28 @@
+{
+  "bridge_interval_ms": 200,
+  "bridge_dir": null,
+  "data_dir": null,
+  "record": true,
+  "rotate_utc": "22:05",
+  "event_log": true,
+  "feeds": [
+    {
+      "name": "NQ", "dataset": "GLBX.MDP3", "symbol": "NQ.v.0", "stype": "continuous",
+      "tick": 0.25, "big_print": 20, "wall_range_ticks": 160, "wall_mult": 3.0,
+      "session_tz": "America/New_York", "session_start": "09:30", "ice_min": 10, "ice_minutes": 60,
+      "sim_price": 21000.0, "enabled": true
+    },
+    {
+      "name": "YM", "dataset": "GLBX.MDP3", "symbol": "YM.v.0", "stype": "continuous",
+      "tick": 1.0, "big_print": 20, "wall_range_ticks": 150, "wall_mult": 3.0,
+      "session_tz": "America/New_York", "session_start": "09:30", "ice_min": 10, "ice_minutes": 60,
+      "sim_price": 44000.0, "enabled": true
+    },
+    {
+      "name": "FDAX", "dataset": "XEUR.EOBI", "symbol": "FDAX.c.0", "stype": "continuous",
+      "tick": 0.5, "big_print": 10, "wall_range_ticks": 120, "wall_mult": 3.0,
+      "session_tz": "Europe/Berlin", "session_start": "09:00", "ice_min": 10, "ice_minutes": 60,
+      "sim_price": 24000.0, "enabled": true
+    }
+  ]
+}

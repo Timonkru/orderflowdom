@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.ex5
+
+# market data is licensed: never commit it (recordings, purchased files, logs, reports)
+data/
+
+# internal notes and screenshots that show licensed data
+docs/FORSCHUNGSPLAN.md
+docs/PREREG_*.md
+docs/screenshot_replay.png
+docs/screenshot_ice*.png
